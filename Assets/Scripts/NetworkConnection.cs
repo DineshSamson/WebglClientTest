@@ -10,7 +10,16 @@ public class NetworkConnection : MonoBehaviour
         var transport = networkManager.GetComponent<UnityTransport>();
 
         transport.UseWebSockets = true;
-        transport.SetConnectionData("127.0.0.1", 7777);
+        transport.UseEncryption = true;
+
+        transport.SetClientSecrets(
+            "identity-number-refers-petersburg.trycloudflare.com"
+        );
+
+        transport.SetConnectionData(
+            "identity-number-refers-petersburg.trycloudflare.com",
+            443
+        );
 
         networkManager.StartClient();
     }
