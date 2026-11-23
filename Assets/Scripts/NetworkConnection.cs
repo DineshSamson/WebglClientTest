@@ -14,7 +14,7 @@ public class NetworkConnection : MonoBehaviour
 
         // Cloudflare hostname for the secure WebGL connection
         transport.SetClientSecrets(
-            "wallpapers-florida-desire-motherboard.trycloudflare.com"
+            "dozens-civilian-perfectly-talent.trycloudflare.com"
         );
 
         // Use an IPv4 address here, not the hostname.
